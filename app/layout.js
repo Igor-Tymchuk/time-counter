@@ -1,7 +1,8 @@
-import { Geist } from 'next/font/google'
+import { Geist, Noto_Sans_Armenian } from 'next/font/google'
 import './globals.css'
 
 const geist = Geist({ subsets: ['latin'], variable: '--font-geist' })
+const armenian = Noto_Sans_Armenian({ subsets: ['armenian'], variable: '--font-armenian' })
 
 export const metadata = {
   title: 'Time Counter — Real Time Elapsed Counter',
@@ -12,5 +13,5 @@ export const metadata = {
 export const viewport = { themeColor: '#050505', colorScheme: 'dark' }
 
 export default function RootLayout({ children }) {
-  return <html lang="en" className="bg-background"><body className={`${geist.variable} antialiased`}>{children}</body></html>
+  return <html lang="en" className="bg-background"><body className={`${geist.variable} ${armenian.variable} antialiased`}>{children}</body></html>
 }
