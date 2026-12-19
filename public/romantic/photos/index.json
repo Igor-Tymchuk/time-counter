@@ -1,0 +1,29 @@
+[
+  {
+    "src": "/romantic/photos/moment-01.jpg",
+    "caption": {
+      "UA": "Осіння прогулянка удвох",
+      "PL": "Jesienny spacer we dwoje",
+      "EN": "An autumn walk together",
+      "HY": "Աշնանային զբոսանք երկուսով"
+    }
+  },
+  {
+    "src": "/romantic/photos/moment-02.jpg",
+    "caption": {
+      "UA": "Тихий вечір біля моря",
+      "PL": "Spokojny wieczór nad morzem",
+      "EN": "A quiet evening by the sea",
+      "HY": "Հանգիստ երեկո ծովի ափին"
+    }
+  },
+  {
+    "src": "/romantic/photos/moment-03.jpg",
+    "caption": {
+      "UA": "Тепла мить за чашкою кави",
+      "PL": "Ciepła chwila przy kawie",
+      "EN": "A warm moment over coffee",
+      "HY": "Ջերմ պահ սուրճի շուրջ"
+    }
+  }
+]

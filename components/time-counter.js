@@ -3,6 +3,7 @@
 import { useEffect, useState } from 'react'
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion'
 import { ArrowUpRight, Check, Copy, Heart, Maximize2, Minimize2 } from 'lucide-react'
+import RomanticExperiences from '@/components/romantic-experiences'
 import { calculateElapsed, formatResult, translations } from '@/lib/time-counter'
 
 const LANGUAGE_KEY = 'time-counter-language'
@@ -105,5 +106,6 @@ export default function TimeCounter() {
       <div className="heart-control">{!romance && <span className="heart-hint">{t.heartHint}</span>}<motion.button className="heart-button" type="button" onClick={revealRomance} aria-label={t.heartLabel} title={t.heartLabel} disabled={Boolean(romance)} animate={reducedMotion ? {} : { scale: [1, 1.18, 1, 1.12, 1] }} transition={reducedMotion ? {} : { duration: 1, ease: 'easeInOut', repeat: Infinity, repeatDelay: .02 }}><Heart size={22} fill="currentColor" strokeWidth={1.5} /></motion.button></div>
     </div>
     <AnimatePresence mode="wait">{romance && <motion.div key={romance.id} className="quote-overlay" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} transition={{ duration: .18 }}><motion.p className="romance-quote" role="status" aria-live="polite" initial={reducedMotion ? { opacity: 0, fontSize: 22 } : { opacity: 0, fontSize: 42, filter: 'blur(14px)' }} animate={reducedMotion ? { opacity: [0, 1, 1, 0] } : { opacity: [0, 1, 1, 0], fontSize: [42, 22, 22, 18], filter: ['blur(14px)', 'blur(0px)', 'blur(0px)', 'blur(18px)'] }} transition={{ duration: 4.2, times: [0, .14, .72, 1], ease: 'easeInOut' }}>{t.quotes[romance.index]}</motion.p></motion.div>}</AnimatePresence>
+    <RomanticExperiences language={language} reducedMotion={reducedMotion} />
   </div>
 }
