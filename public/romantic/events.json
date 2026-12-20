@@ -1,0 +1,47 @@
+[
+  {
+    "date": "10-07",
+    "title": {
+      "UA": "Перша зорова зустріч",
+      "PL": "Pierwsze spotkanie wzrokowe",
+      "EN": "The first time our eyes met",
+      "HY": "Առաջին հայացքների հանդիպումը"
+    }
+  },
+  {
+    "date": "12-02",
+    "title": {
+      "UA": "Перші обійми",
+      "PL": "Pierwszy uścisk",
+      "EN": "Our first hug",
+      "HY": "Մեր առաջին գրկախառնությունը"
+    }
+  },
+  {
+    "date": "12-07",
+    "title": {
+      "UA": "Перший поцілунок",
+      "PL": "Pierwszy pocałunek",
+      "EN": "Our first kiss",
+      "HY": "Մեր առաջին համբույրը"
+    }
+  },
+  {
+    "date": "12-11",
+    "title": {
+      "UA": "Перший секс",
+      "PL": "Nasz pierwszy intymny raz",
+      "EN": "Our first intimate moment",
+      "HY": "Մեր առաջին մտերմիկ պահը"
+    }
+  },
+  {
+    "date": "12-16",
+    "title": {
+      "UA": "Зізнання в коханні",
+      "PL": "Wyznanie miłości",
+      "EN": "A declaration of love",
+      "HY": "Սիրո խոստովանություն"
+    }
+  }
+]

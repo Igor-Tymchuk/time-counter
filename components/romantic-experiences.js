@@ -1,6 +1,7 @@
 'use client'
 
 import { useEffect, useRef, useState } from 'react'
+import RomanticCalendar from '@/components/romantic-calendar'
 import useSWR from 'swr'
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion'
 import { ChevronLeft, ChevronRight, Heart, Leaf, Mail, Music2, Pause, Play, Star, X } from 'lucide-react'
@@ -258,6 +259,7 @@ export default function RomanticExperiences({ language = 'EN', reducedMotion = f
     <div className="memory-actions" aria-label={language === 'UA' ? 'Романтичні спогади' : language === 'PL' ? 'Romantyczne wspomnienia' : language === 'HY' ? 'Ռոմանտիկ հիշողություններ' : 'Romantic memories'}>
       <button className="memory-launcher star-launcher" type="button" onClick={openGallery} aria-label={t.star} title={t.star}><Star size={22} fill="currentColor" strokeWidth={1.4} /></button>
       <button className="memory-launcher envelope-launcher" type="button" onClick={openLetter} aria-label={t.envelope} title={t.envelope}><Mail size={21} strokeWidth={1.6} /></button>
+      <RomanticCalendar language={language} reducedMotion={reducedMotion} />
     </div>
 
     <AnimatePresence>
